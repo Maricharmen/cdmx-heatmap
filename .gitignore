@@ -1,0 +1,9 @@
+node_modules/
+dist/
+pipeline/cache/
+pipeline/.venv/
+public/data/*
+!public/data/README.md
+__pycache__/
+pipeline/build.log
+*.tsbuildinfo
