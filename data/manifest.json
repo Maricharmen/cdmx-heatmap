@@ -1,0 +1,432 @@
+{
+ "schema": 1,
+ "generated_at": "2026-11-17T21:26:14+00:00",
+ "sources": [
+  {
+   "name": "Carpetas de investigación FGJ",
+   "publisher": "Fiscalía General de Justicia de la Ciudad de México (FGJCDMX)",
+   "url": "https://datos.cdmx.gob.mx/dataset/carpetas-de-investigacion-fgj-de-la-ciudad-de-mexico",
+   "dataset_modified": "2026-08-31T23:46:18.149147",
+   "resources": [
+    {
+     "name": "Carpetas de Investigación (acumulado 2016-2024) ",
+     "url": "https://archivo.datos.cdmx.gob.mx/FGJ/carpetas/carpetasFGJ_acumulado_2025_01.csv",
+     "last_modified": "2026-08-31T22:46:12.804173"
+    },
+    {
+     "name": "Carpetas de Investigación (2024)",
+     "url": "https://archivo.datos.cdmx.gob.mx/FGJ/carpetas/carpetasFGJ_2024.csv",
+     "last_modified": "2026-08-31T22:46:14.508311"
+    },
+    {
+     "name": "Carpetas de Investigación (2023)",
+     "url": "https://archivo.datos.cdmx.gob.mx/FGJ/carpetas/carpetasFGJ_2023.csv",
+     "last_modified": "2026-08-31T22:46:15.554259"
+    },
+    {
+     "name": "Carpetas de Investigación (2022)",
+     "url": "https://archivo.datos.cdmx.gob.mx/FGJ/carpetas/carpetasFGJ_2022.csv",
+     "last_modified": "2026-08-31T22:46:16.728414"
+    },
+    {
+     "name": "Carpetas de Investigación (2021)",
+     "url": "https://archivo.datos.cdmx.gob.mx/FGJ/carpetas/carpetasFGJ_2021.csv",
+     "last_modified": "2026-08-31T22:46:17.920455"
+    },
+    {
+     "name": "Carpetas de Investigación (2020)",
+     "url": "https://archivo.datos.cdmx.gob.mx/FGJ/carpetas/carpetasFGJ_2020.csv",
+     "last_modified": "2026-08-31T22:46:19.425549"
+    },
+    {
+     "name": "Carpetas de Investigación (2019)",
+     "url": "https://archivo.datos.cdmx.gob.mx/FGJ/carpetas/carpetasFGJ_2019.csv",
+     "last_modified": "2026-08-31T22:46:20.784661"
+    },
+    {
+     "name": "Carpetas de Investigación (2018)",
+     "url": "https://archivo.datos.cdmx.gob.mx/FGJ/carpetas/carpetasFGJ_2018.csv",
+     "last_modified": "2026-08-31T22:46:22.538028"
+    },
+    {
+     "name": "Carpetas de Investigación (2017)",
+     "url": "https://archivo.datos.cdmx.gob.mx/FGJ/carpetas/carpetasFGJ_2017.csv",
+     "last_modified": "2026-08-31T22:46:24.073122"
+    },
+    {
+     "name": "Carpetas de Investigación (2016)",
+     "url": "https://archivo.datos.cdmx.gob.mx/FGJ/carpetas/carpetasFGJ_2016.csv",
+     "last_modified": "2026-08-31T22:46:25.268719"
+    }
+   ],
+   "retrieved_at": "2026-11-17T21:23:46+00:00"
+  },
+  {
+   "name": "Colonias del IECM - 2019",
+   "publisher": "Gobierno de la Ciudad de México – Portal de Datos Abiertos",
+   "url": "https://datos.cdmx.gob.mx/dataset/coloniascdmx",
+   "dataset_modified": "2026-09-01T22:32:47.773246",
+   "resources": [
+    {
+     "name": "Colonias CDMX ",
+     "url": "https://datos.cdmx.gob.mx/dataset/04a1900a-0c2f-41ed-94dc-3d2d5bad4065/resource/8070ee81-9111-437e-a3dd-0c3cc6dce9f4/download/8070ee81-9111-437e-a3dd-0c3cc6dce9f4.json",
+     "last_modified": "2026-08-28T05:38:26.936357"
+    }
+   ],
+   "retrieved_at": "2026-11-17T21:24:01+00:00"
+  },
+  {
+   "name": "Límite de Alcaldías (áreas geoestadísticas municipales)",
+   "publisher": "Gobierno de la Ciudad de México – Portal de Datos Abiertos",
+   "url": "https://datos.cdmx.gob.mx/dataset/alcaldias",
+   "dataset_modified": "2026-09-01T23:10:49.137929",
+   "resources": [
+    {
+     "name": "Limite de las Alcaldías",
+     "url": "https://datos.cdmx.gob.mx/dataset/bae265a8-d1f6-4614-b399-4184bc93e027/resource/deb5c583-84e2-4e07-a706-1b3a0dbc99b0/download/deb5c583-84e2-4e07-a706-1b3a0dbc99b0.json",
+     "last_modified": "2026-08-28T05:19:59.935356"
+    }
+   ],
+   "retrieved_at": "2026-11-17T21:24:07+00:00"
+  }
+ ],
+ "coverage": {
+  "from": "2019-01",
+  "to": "2025-01",
+  "date_field": "fecha_hecho",
+  "latest_fecha_inicio": "2025-01-31"
+ },
+ "categories": [
+  {
+   "id": 0,
+   "key": "robo_transeunte",
+   "label": "Robo a transeúnte"
+  },
+  {
+   "id": 1,
+   "key": "robo_vehiculo",
+   "label": "Robo de vehículo"
+  },
+  {
+   "id": 2,
+   "key": "robo_casa",
+   "label": "Robo a casa habitación"
+  },
+  {
+   "id": 3,
+   "key": "robo_negocio",
+   "label": "Robo a negocio"
+  },
+  {
+   "id": 4,
+   "key": "homicidio",
+   "label": "Homicidio"
+  },
+  {
+   "id": 5,
+   "key": "lesiones",
+   "label": "Lesiones"
+  },
+  {
+   "id": 6,
+   "key": "sexuales",
+   "label": "Delitos sexuales"
+  },
+  {
+   "id": 7,
+   "key": "otros",
+   "label": "Otros delitos patrimoniales y personales"
+  }
+ ],
+ "category_rules": {
+  "exclude": [
+   "HECHO NO DELICTIVO",
+   "^SUICIDIO",
+   "^PERDIDA DE LA VIDA"
+  ],
+  "rules": [
+   {
+    "category": "otros",
+    "regex": "^TENTATIVA DE (HOMICIDIO|FEMINICIDIO)"
+   },
+   {
+    "category": "robo_transeunte",
+    "regex": "ROBO A TRANSEUNTE"
+   },
+   {
+    "category": "robo_vehiculo",
+    "regex": "ROBO DE (VEHICULO|MOTOCICLETA)"
+   },
+   {
+    "category": "robo_casa",
+    "regex": "ROBO A CASA HABITACION"
+   },
+   {
+    "category": "robo_negocio",
+    "regex": "ROBO A NEGOCIO"
+   },
+   {
+    "category": "homicidio",
+    "regex": "^(HOMICIDIO|FEMINICIDIO)(?!.*CULPOS)"
+   },
+   {
+    "category": "lesiones",
+    "regex": "^LESIONES(?!.*CULPOS)"
+   },
+   {
+    "category": "sexuales",
+    "regex": "SEXUAL|ESTUPRO|VIOLACION(?! DE )"
+   }
+  ],
+  "default": "otros",
+  "audit_file": "delitos_clasificacion.csv"
+ },
+ "hour_bands": [
+  {
+   "id": 0,
+   "key": "madrugada",
+   "label": "Madrugada (00:00–05:59)"
+  },
+  {
+   "id": 1,
+   "key": "manana",
+   "label": "Mañana (06:00–11:59)"
+  },
+  {
+   "id": 2,
+   "key": "tarde",
+   "label": "Tarde (12:00–17:59)"
+  },
+  {
+   "id": 3,
+   "key": "noche",
+   "label": "Noche (18:00–23:59)"
+  },
+  {
+   "id": 4,
+   "key": "sin_hora",
+   "label": "Sin hora registrada"
+  }
+ ],
+ "years": [
+  {
+   "year": 2019,
+   "file": "records_2019.bin",
+   "rows": 197770,
+   "records": 465678,
+   "offsets": {
+    "cell": 0,
+    "count": 791080,
+    "colonia": 1186620,
+    "cat": 1582160,
+    "month": 1779932,
+    "hour": 1977704
+   },
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "year": 2020,
+   "file": "records_2020.bin",
+   "rows": 168839,
+   "records": 388431,
+   "offsets": {
+    "cell": 0,
+    "count": 675356,
+    "colonia": 1013036,
+    "cat": 1350716,
+    "month": 1519556,
+    "hour": 1688396
+   },
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "year": 2021,
+   "file": "records_2021.bin",
+   "rows": 182708,
+   "records": 425568,
+   "offsets": {
+    "cell": 0,
+    "count": 730832,
+    "colonia": 1096248,
+    "cat": 1461664,
+    "month": 1644372,
+    "hour": 1827080
+   },
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "year": 2022,
+   "file": "records_2022.bin",
+   "rows": 187295,
+   "records": 441112,
+   "offsets": {
+    "cell": 0,
+    "count": 749180,
+    "colonia": 1123772,
+    "cat": 1498364,
+    "month": 1685660,
+    "hour": 1872956
+   },
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "year": 2023,
+   "file": "records_2023.bin",
+   "rows": 185518,
+   "records": 437346,
+   "offsets": {
+    "cell": 0,
+    "count": 742072,
+    "colonia": 1113108,
+    "cat": 1484144,
+    "month": 1669664,
+    "hour": 1855184
+   },
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "year": 2024,
+   "file": "records_2024.bin",
+   "rows": 170275,
+   "records": 310489,
+   "offsets": {
+    "cell": 0,
+    "count": 681100,
+    "colonia": 1021652,
+    "cat": 1362204,
+    "month": 1532480,
+    "hour": 1702756
+   },
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "year": 2025,
+   "file": "records_2025.bin",
+   "rows": 10144,
+   "records": 11280,
+   "offsets": {
+    "cell": 0,
+    "count": 40576,
+    "colonia": 60864,
+    "cat": 81152,
+    "month": 91296,
+    "hour": 101440
+   },
+   "months": [
+    1
+   ]
+  }
+ ],
+ "cells": {
+  "file": "cells.bin",
+  "count": 17032,
+  "cell_size_deg": 0.002
+ },
+ "colonias": {
+  "file": "colonias.geojson",
+  "count": 1811,
+  "has_population": false
+ },
+ "alcaldias": {
+  "file": "alcaldias.geojson",
+  "count": 16
+ },
+ "no_colonia_index": 65535,
+ "quality": {
+  "rows_read": 4086167,
+  "excluded_non_crime": 147384,
+  "excluded_no_date": 986,
+  "excluded_out_of_period": 1330435,
+  "excluded_no_coordinates": 125897,
+  "excluded_outside_cdmx": 1561,
+  "in_cdmx_without_colonia": 2140,
+  "mapped": 2479904
+ },
+ "limitations": [
+  "Los datos corresponden a carpetas de investigación iniciadas ante la FGJCDMX: solo reflejan delitos denunciados. La cifra negra (delitos no denunciados) no está representada.",
+  "La ubicación es la registrada en la carpeta; puede ser aproximada o corresponder al lugar de la denuncia. Los registros sin coordenadas válidas se excluyen del mapa.",
+  "La fecha usada es la fecha del hecho reportada por la víctima. Los meses más recientes pueden estar incompletos porque hay denuncias tardías y la FGJCDMX actualiza registros retroactivamente.",
+  "La clasificación en 8 categorías se hace con reglas sobre el texto del delito (ver delitos_clasificacion.csv). Homicidios y lesiones culposos (p. ej., por tránsito) se cuentan en 'Otros'.",
+  "Las cifras pueden diferir de las del SESNSP, que usa criterios de homologación distintos y solo publica datos por municipio/alcaldía.",
+  "Los niveles de incidencia son relativos entre colonias de la CDMX para los filtros elegidos; no son una medida absoluta de seguridad.",
+  "Zonas con mucha población flotante (centros comerciales, de trabajo o de transporte) muestran más delitos y tasas por residente elevadas."
+ ]
+}

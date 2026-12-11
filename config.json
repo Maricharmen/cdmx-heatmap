@@ -1,0 +1,5 @@
+{
+  "dataUrl": "data/",
+  "minRecordsForLevel": 10,
+  "minPopulationForRate": 500
+}
